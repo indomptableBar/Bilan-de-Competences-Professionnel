@@ -2,6 +2,10 @@
 
 Une application web interactive pour aider les utilisateurs à identifier les métiers qui correspondent à leurs compétences et aspirations professionnelles.
 
+
+<img src="background.png" align="center"/>
+
+
 ## Structure du Projet
 
 ```
