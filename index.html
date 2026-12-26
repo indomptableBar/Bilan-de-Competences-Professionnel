@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilan de Compétences Professionnel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bilan de Compétences Professionnel</h1>
+            <p>Découvrez quels métiers correspondent à vos compétences</p>
+        </header>
+
+        <nav class="mode-selector">
+            <button id="simple-mode" class="mode-btn active">Questionnaire Simple</button>
+            <button id="advanced-mode" class="mode-btn">Analyse Avancée</button>
+        </nav>
+
+        <main>
+            <!-- Section Questionnaire Simple -->
+            <section id="simple-questionnaire" class="questionnaire-section">
+                <h2>Questionnaire Rapide</h2>
+                <p class="section-description">Répondez à ces 15 questions pour obtenir une première orientation professionnelle.</p>
+                
+                <form id="simple-form">
+                    <div class="question" data-question="1">
+                        <h3>1. Quel est votre niveau d'études le plus élevé ?</h3>
+                        <select name="education-level" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="7">Aucun diplôme</option>
+                            <option value="6">BEPC / Brevet des collèges</option>
+                            <option value="5">CAP / BEP</option>
+                            <option value="4">Bac général, technologique ou professionnel</option>
+                            <option value="3">Bac+2 (BTS, DUT)</option>
+                            <option value="2">Bac+3/4 (Licence, Maîtrise)</option>
+                            <option value="1">Bac+5 ou plus (Master, Doctorat)</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="2">
+                        <h3>2. Avez-vous de l'expérience professionnelle ?</h3>
+                        <select name="experience" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Aucune expérience</option>
+                            <option value="1">Moins de 1 an</option>
+                            <option value="2">1 à 5 ans</option>
+                            <option value="3">5 à 10 ans</option>
+                            <option value="4">Plus de 10 ans</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="3">
+                        <h3>3. Quel est votre domaine de compétence principal ?</h3>
+                        <select name="main-domain" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="administration">Administration / Gestion</option>
+                            <option value="sante">Santé / Social</option>
+                            <option value="technique">Technique / Ingénierie</option>
+                            <option value="commerce">Commerce / Vente</option>
+                            <option value="education">Éducation / Formation</option>
+                            <option value="art">Art / Culture</option>
+                            <option value="informatique">Informatique / Numérique</option>
+                            <option value="bâtiment">Bâtiment / Travaux Publics</option>
+                            <option value="industrie">Industrie / Production</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="4">
+                        <h3>4. Maîtrisez-vous les outils informatiques de base (Word, Excel, Internet) ?</h3>
+                        <select name="it-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Non</option>
+                            <option value="1">Bases seulement</option>
+                            <option value="2">Bonne maîtrise</option>
+                            <option value="3">Expert</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="5">
+                        <h3>5. Avez-vous des compétences en gestion ou management ?</h3>
+                        <select name="management-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Aucune</option>
+                            <option value="1">Gestion d'une petite équipe</option>
+                            <option value="2">Gestion de projet</option>
+                            <option value="3">Management stratégique</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="6">
+                        <h3>6. Quel est votre niveau en langues étrangères (anglais surtout) ?</h3>
+                        <select name="language-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Aucun</option>
+                            <option value="1">Scolaire</option>
+                            <option value="2">Conversation courante</option>
+                            <option value="3">Bilingue / Professionnel</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="7">
+                        <h3>7. Avez-vous des compétences techniques spécifiques ?</h3>
+                        <select name="technical-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Aucune</option>
+                            <option value="1">Mécanique / Électrique</option>
+                            <option value="2">Informatique / Programmation</option>
+                            <option value="3">Bâtiment / Construction</option>
+                            <option value="4">Santé / Médical</option>
+                            <option value="5">Autres compétences techniques</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="8">
+                        <h3>8. Préférez-vous travailler...</h3>
+                        <select name="work-preference" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="bureau">En intérieur / Bureau</option>
+                            <option value="terrain">Sur le terrain</option>
+                            <option value="mixte">Mixte (bureau + terrain)</option>
+                            <option value="tele">En télétravail</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="9">
+                        <h3>9. Quel type de contrat recherchez-vous ?</h3>
+                        <select name="contract-type" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="cdi">CDI</option>
+                            <option value="cdd">CDD</option>
+                            <option value="freelance">Freelance / Indépendant</option>
+                            <option value="temp">Intérim / Temporaire</option>
+                            <option value="indifferent">Indifférent</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="10">
+                        <h3>10. Êtes-vous prêt à vous former pour acquérir de nouvelles compétences ?</h3>
+                        <select name="training-willingness" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Non</option>
+                            <option value="1">Oui, formation courte</option>
+                            <option value="2">Oui, formation longue</option>
+                            <option value="3">Oui, reconversion complète</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="11">
+                        <h3>11. Avez-vous des compétences en communication ?</h3>
+                        <select name="communication-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Limitées</option>
+                            <option value="1">Bonne communication orale</option>
+                            <option value="2">Bonne communication écrite</option>
+                            <option value="3">Excellente communication (orale et écrite)</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="12">
+                        <h3>12. Quel est votre niveau en mathématiques / logique ?</h3>
+                        <select name="math-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Faible</option>
+                            <option value="1">Moyen</option>
+                            <option value="2">Bon</option>
+                            <option value="3">Excellente</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="13">
+                        <h3>13. Avez-vous des compétences créatives (design, écriture, art) ?</h3>
+                        <select name="creative-skills" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Aucune</option>
+                            <option value="1">Quelques bases</option>
+                            <option value="2">Bonne maîtrise</option>
+                            <option value="3">Expert / Professionnel</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="14">
+                        <h3>14. Préférez-vous travailler...</h3>
+                        <select name="work-style" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="alone">Seul(e)</option>
+                            <option value="team">En équipe</option>
+                            <option value="mix">Les deux indifféremment</option>
+                        </select>
+                    </div>
+
+                    <div class="question" data-question="15">
+                        <h3>15. Quel est votre niveau de responsabilité souhaité ?</h3>
+                        <select name="responsibility-level" required>
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="0">Exécutant</option>
+                            <option value="1">Responsable d'une tâche</option>
+                            <option value="2">Responsable d'une équipe</option>
+                            <option value="3">Responsable d'un service / département</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" id="prev-btn" class="nav-btn" disabled>Précédent</button>
+                        <button type="button" id="next-btn" class="nav-btn">Suivant</button>
+                        <button type="submit" id="submit-simple" class="submit-btn">Obtenir mes résultats</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Section Analyse Avancée -->
+            <section id="advanced-questionnaire" class="questionnaire-section hidden">
+                <h2>Analyse Avancée des Compétences</h2>
+                <p class="section-description">Sélectionnez vos compétences parmi une liste détaillée pour une analyse précise basée sur les données du marché.</p>
+                
+                <div class="advanced-options">
+                    <div class="competence-category">
+                        <h3>📊 Compétences Administratives</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="gestion-projet"> Gestion de projet</label>
+                            <label><input type="checkbox" name="skills" value="comptabilite"> Comptabilité / Finance</label>
+                            <label><input type="checkbox" name="skills" value="rh"> Ressources Humaines</label>
+                            <label><input type="checkbox" name="skills" value="logistique"> Logistique</label>
+                            <label><input type="checkbox" name="skills" value="administration"> Administration générale</label>
+                            <label><input type="checkbox" name="skills" value="juridique"> Juridique</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>💻 Compétences Informatique & Numérique</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="programmation"> Programmation</label>
+                            <label><input type="checkbox" name="skills" value="web-design"> Design Web</label>
+                            <label><input type="checkbox" name="skills" value="bases-donnees"> Bases de données</label>
+                            <label><input type="checkbox" name="skills" value="reseaux"> Réseaux / Sécurité</label>
+                            <label><input type="checkbox" name="skills" value="analyse-donnees"> Analyse de données</label>
+                            <label><input type="checkbox" name="skills" value="ia"> Intelligence Artificielle</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🏥 Compétences Santé & Social</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="soins-infirmiers"> Soins infirmiers</label>
+                            <label><input type="checkbox" name="skills" value="medecine"> Médecine</label>
+                            <label><input type="checkbox" name="skills" value="social"> Travail social</label>
+                            <label><input type="checkbox" name="skills" value="psychologie"> Psychologie</label>
+                            <label><input type="checkbox" name="skills" value="pharmacie"> Pharmacie</label>
+                            <label><input type="checkbox" name="skills" value="urgences"> Urgences / Secours</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🏗️ Compétences Technique & Industrie</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="mecanique"> Mécanique</label>
+                            <label><input type="checkbox" name="skills" value="electrique"> Électricité / Électronique</label>
+                            <label><input type="checkbox" name="skills" value="batiment"> Bâtiment / Construction</label>
+                            <label><input type="checkbox" name="skills" value="maintenance"> Maintenance industrielle</label>
+                            <label><input type="checkbox" name="skills" value="production"> Production / Fabrication</label>
+                            <label><input type="checkbox" name="skills" value="qualite"> Contrôle qualité</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🎓 Compétences Éducation & Formation</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="enseignement"> Enseignement</label>
+                            <label><input type="checkbox" name="skills" value="formation"> Formation professionnelle</label>
+                            <label><input type="checkbox" name="skills" value="coaching"> Coaching</label>
+                            <label><input type="checkbox" name="skills" value="pedagogie"> Pédagogie</label>
+                            <label><input type="checkbox" name="skills" value="conseil"> Conseil</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🛒 Compétences Commerce & Vente</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="vente"> Vente</label>
+                            <label><input type="checkbox" name="skills" value="marketing"> Marketing</label>
+                            <label><input type="checkbox" name="skills" value="negociation"> Négociation</label>
+                            <label><input type="checkbox" name="skills" value="relation-client"> Relation client</label>
+                            <label><input type="checkbox" name="skills" value="achats"> Achats / Approvisionnement</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🎨 Compétences Art & Culture</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="design"> Design graphique</label>
+                            <label><input type="checkbox" name="skills" value="communication"> Communication visuelle</label>
+                            <label><input type="checkbox" name="skills" value="ecriture"> Écriture / Rédaction</label>
+                            <label><input type="checkbox" name="skills" value="musique"> Musique</label>
+                            <label><input type="checkbox" name="skills" value="arts"> Arts plastiques</label>
+                        </div>
+                    </div>
+
+                    <div class="competence-category">
+                        <h3>🚜 Autres Compétences</h3>
+                        <div class="skill-checkboxes">
+                            <label><input type="checkbox" name="skills" value="agriculture"> Agriculture</label>
+                            <label><input type="checkbox" name="skills" value="transport"> Transport / Logistique</label>
+                            <label><input type="checkbox" name="skills" value="securite"> Sécurité</label>
+                            <label><input type="checkbox" name="skills" value="environnement"> Environnement</label>
+                            <label><input type="checkbox" name="skills" value="recherche"> Recherche</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-advanced" class="submit-btn">Analyser mes compétences</button>
+                </div>
+            </section>
+
+            <!-- Section Résultats -->
+            <section id="results-section" class="questionnaire-section hidden">
+                <h2>Vos Résultats</h2>
+                <div id="results-content"></div>
+                <button id="restart-btn" class="submit-btn">Recommencer</button>
+            </section>
+
+            <!-- Section Chargement -->
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Analyse en cours...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Basé sur les données de l'INSEE et de l'Enquête Emploi en Continu 2023</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
