@@ -1,6 +1,7 @@
 # Interface Web - Bilan de Compétences Professionnel
 
-Une application web interactive pour aider les utilisateurs à identifier les métiers qui correspondent à leurs compétences et aspirations professionnelles.
+Une application web pour aider les personnes qui desir un changement à identifier les métiers qui correspondent à leurs compétences et aspirations professionnelles.
+C'est gratuit et 15 questions cela vous donne une orientation facile ! et aucune inscription a la clé. 
 
 
 <img src="background.png" align="center"/>
